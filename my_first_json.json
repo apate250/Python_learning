@@ -1,0 +1,25 @@
+{
+    "products":[
+        {
+            "name" : "Aayush",
+            "surname": "patel",
+            "age": 26,
+            "is_male": true
+        },
+
+        {
+            "name" : "Prisha",
+            "surname": "Gandhi",
+            "age": 24,
+            "is_male": null
+
+        }
+
+
+    ]
+    
+
+
+
+}
+
